@@ -1,0 +1,330 @@
+<!doctype html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>Ralvie AI — Work that works for you</title>
+    <style>
+      /* Resets */
+      html,body{margin:0!important;padding:0!important;width:100%!important;height:100%!important}
+      img{border:0;outline:none;text-decoration:none;display:block;-ms-interpolation-mode:bicubic}
+      table{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt}
+      a{text-decoration:none}
+
+      /* Colors & tokens */
+      .bg{background:#0e1224} /* page background stays dark */
+      .panel{background:#ffffff;border:0;border-radius:18px}
+      .brandbar{background:#ffffff;border-radius:18px}
+      .text-dark{color:#0f1631!important}
+      .muted{color:#4b5563}
+      .h1{font:800 30px/1.2 Inter,Segoe UI,Arial,sans-serif;color:#0f1631}
+      .h2{font:800 22px/1.35 Inter,Segoe UI,Arial,sans-serif;color:#0f1631}
+      .p{font:400 16px/1.7 Inter,Segoe UI,Arial,sans-serif;color:#0f1631}
+      .badge{font:800 12px/1 Inter,Segoe UI,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#0f1631}
+      .btn{display:inline-block;padding:14px 22px;border-radius:999px;font:800 14px/1 Inter,Segoe UI,Arial,sans-serif;color:#0b0f1f;background:#9dffde}
+      .btn-alt{background:#b7a3ff}
+      .btn-ghost{background:transparent;border:1px solid #0f1631;color:#0f1631}
+      .divider{height:1px;background:rgba(15,22,49,0.12);line-height:1px;font-size:0}
+      .center{text-align:center}
+      .right{text-align:right}
+      .px{padding-left:24px;padding-right:24px}
+      .py{padding-top:24px;padding-bottom:24px}
+      .sp8{height:8px;line-height:8px;font-size:8px}
+      .sp16{height:16px;line-height:16px;font-size:16px}
+      .sp24{height:24px;line-height:24px;font-size:24px}
+      .sp32{height:32px;line-height:32px;font-size:32px}
+
+      /* Lists & marks */
+      .list{padding:0;margin:0;list-style:none}
+      .tick{color:#0ea5a3}
+      .cross{color:#e11d48}
+
+      /* Pricing emphasis */
+      .price{font:900 34px/1 Inter,Segoe UI,Arial,sans-serif;color:#0f1631}
+      .price-heading{font:900 24px/1.2 Inter,Segoe UI,Arial,sans-serif;color:#0f1631}
+      .price-card{min-height:240px}
+
+      /* Social icons (dark-white default, lighten on hover where supported) */
+      .social a img{opacity:.9;transition:opacity .2s ease, filter .2s ease}
+      .social a:hover img{opacity:1;filter:brightness(1.08)}
+
+      /* Mobile */
+      @media only screen and (max-width:600px){
+        .px{padding-left:16px!important;padding-right:16px!important}
+        .py{padding-top:16px!important;padding-bottom:16px!important}
+        .stack{display:block!important;width:100%!important}
+        .btn{display:block!important;width:100%!important;text-align:center!important;margin-bottom:8px!important}
+        .h1{font-size:26px!important}
+        .h2{font-size:20px!important}
+        .p{font-size:15px!important}
+        .price{font-size:30px!important}
+        .price-heading{font-size:22px!important}
+      }
+
+      /* Dark mode: keep boxes white as requested */
+      @media (prefers-color-scheme: dark){
+        .bg{background:#0a0f1f!important}
+        .panel{background:#ffffff!important}
+        .brandbar{background:#ffffff!important}
+        .divider{background:rgba(15,22,49,0.18)!important}
+        .p,.h1,.h2,.badge{color:#0f1631!important}
+        .btn-ghost{border-color:#0f1631!important;color:#0f1631!important}
+      }
+    </style>
+  </head>
+  <body class="bg">
+    <center role="article" aria-roledescription="email">
+      <div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">
+        The smarter way to work — Ralvie AI compares against Clockify and shows how AI gives your time back.
+      </div>
+
+      <table role="presentation" width="100%">
+        <tr>
+          <td>
+            <table role="presentation" align="center" width="100%" style="max-width:680px">
+              <tr>
+                <td class="px py">
+                  <!-- Brand Bar (white) -->
+                  <table role="presentation" width="100%" class="brandbar">
+                    <tr>
+                      <td class="px py">
+                        <table width="100%">
+                          <tr>
+                            <td>
+                              <a href="https://ralvie.ai" target="_blank" aria-label="Ralvie AI">
+                                <img src="https://ralvie.ai/wp-content/uploads/2024/10/Ralvie-logo.svg" width="160" alt="Ralvie AI Logo" style="height:auto;max-width:160px">
+                              </a>
+                            </td>
+                            <td class="right">
+                              <span class="badge">The smarter way to work</span>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <div class="sp24">&zwnj;</div>
+
+                  <!-- Hero -->
+                  <table role="presentation" width="100%" class="panel">
+                    <tr>
+                      <td class="px py center">
+                        <div class="h1">Clockify shows you the time.<br>Ralvie AI gives you your time back.</div>
+                        <div class="sp16">&zwnj;</div>
+                        <div class="p">Still relying on manual timers, basic reports, and scattered tools? <strong>Ralvie AI</strong> is the next-gen productivity platform that thinks, summarizes, and acts — so you can focus on what matters.</div>
+                        <div class="sp24">&zwnj;</div>
+                        <a class="btn" href="https://ralvie.ai?utm_source=email&utm_medium=hero&utm_campaign=clockify-compare" target="_blank">Start Free Trial</a>
+                        <span style="display:inline-block;width:8px"></span>
+                        <a class="btn btn-alt" href="https://ralvie.ai/#pricing?utm_source=email&utm_medium=hero&utm_campaign=clockify-compare" target="_blank">Use Freemium Plan</a>
+                        <span style="display:inline-block;width:8px"></span>
+                        <a class="btn btn-ghost" href="https://cal.com/ralvie/demo?utm_source=email&utm_medium=hero&utm_campaign=clockify-compare" target="_blank">Schedule a Demo</a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <div class="sp32">&zwnj;</div>
+                  <div class="divider"></div>
+                  <div class="sp32">&zwnj;</div>
+
+                  <!-- Feature Comparison (title white) -->
+                  <table role="presentation" width="100%">
+                    <tr>
+                      <td class="h2" style="color:#ffffff;">Feature Comparison</td>
+                    </tr>
+                  </table>
+                  <div class="sp16">&zwnj;</div>
+
+                  <table role="presentation" width="100%">
+                    <tr>
+                      <!-- Clockify -->
+                      <td class="stack" width="50%" valign="top" style="padding-right:10px">
+                        <table role="presentation" class="panel" width="100%">
+                          <tr>
+                            <td class="px py">
+                              <div class="badge muted">Clockify</div>
+                              <div class="sp16">&zwnj;</div>
+                              <ul class="list p">
+                                <li>✅ Time Tracking</li>
+                                <li><span class="cross">❌</span> AI Timesheets</li>
+                                <li><span class="cross">❌</span> Email Summarization</li>
+                                <li><span class="cross">❌</span> Real-Time Dashboard</li>
+                                <li><span class="cross">❌</span> AI Add-ons</li>
+                              </ul>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <!-- Ralvie -->
+                      <td class="stack" width="50%" valign="top" style="padding-left:10px">
+                        <table role="presentation" class="panel" width="100%">
+                          <tr>
+                            <td class="px py">
+                              <div class="badge text-dark">Ralvie AI</div>
+                              <div class="sp16">&zwnj;</div>
+                              <ul class="list p">
+                                <li><span class="tick">✅</span> Auto Time Logging</li>
+                                <li><span class="tick">✅</span> AI-Powered Timesheets</li>
+                                <li><span class="tick">✅</span> Smart Email Assistant</li>
+                                <li><span class="tick">✅</span> Live Productivity Dashboard</li>
+                                <li><span class="tick">✅</span> Affordable AI Add-ons</li>
+                              </ul>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <div class="sp32">&zwnj;</div>
+
+                  <!-- Why Ralvie -->
+                  <table role="presentation" width="100%" class="panel">
+                    <tr>
+                      <td class="px py">
+                        <div class="h2">Why Ralvie AI Is Built for Real Work</div>
+                        <div class="sp8">&zwnj;</div>
+                        <table role="presentation" width="100%">
+                          <tr>
+                            <td class="p" valign="top" style="width:18px">•</td>
+                            <td class="p">Your day, auto-logged by an <strong>AI Time Agent</strong>.</td>
+                          </tr>
+                          <tr>
+                            <td class="p" valign="top">•</td>
+                            <td class="p"><strong>Smart Work Summary Agent</strong> gives instant team updates.</td>
+                          </tr>
+                          <tr>
+                            <td class="p" valign="top">•</td>
+                            <td class="p">Inbox automation: replies, follow-ups, and email priorities.</td>
+                          </tr>
+                          <tr>
+                            <td class="p" valign="top">•</td>
+                            <td class="p">Customizable AI workflows for teams, freelancers, and growing businesses.</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <div class="sp32">&zwnj;</div>
+
+                  <!-- Pricing Comparison (title white) -->
+                  <table role="presentation" width="100%">
+                    <tr>
+                      <td class="h2" style="color:#ffffff;">Pricing Comparison</td>
+                    </tr>
+                  </table>
+                  <div class="sp16">&zwnj;</div>
+
+                  <table role="presentation" width="100%">
+                    <tr>
+                      <!-- Ralvie Pricing -->
+                      <td class="stack" width="50%" valign="top" style="padding-right:10px">
+                        <table role="presentation" class="panel price-card" width="100%">
+                          <tr><td class="px py center">
+                            <div class="price-heading">Ralvie AI Pricing</div>
+                            <div class="sp8">&zwnj;</div>
+                            <div class="p">Starter Plan: <span class="price">$3</span>/user/mo</div>
+                            <div class="p">Pro Plan: <span class="price">$6</span>/user/mo</div>
+                            <div class="sp16">&zwnj;</div>
+                            <a class="btn" href="https://ralvie.ai/#pricing?utm_source=email&utm_medium=pricing&utm_campaign=clockify-compare" target="_blank">Checkout Pricing</a>
+                          </td></tr>
+                        </table>
+                      </td>
+                      <!-- Clockify Pricing -->
+                      <td class="stack" width="50%" valign="top" style="padding-left:10px">
+                        <table role="presentation" class="panel price-card" width="100%">
+                          <tr><td class="px py center">
+                            <div class="price-heading">Clockify</div>
+                            <div class="sp8">&zwnj;</div>
+                            <div class="p">Basic Plan: <span class="price">$7</span>/user/mo</div>
+                            <div class="sp16">&zwnj;</div>
+                            <a class="btn btn-ghost" href="https://clockify.me/prices" target="_blank">Pricing</a>
+                          </td></tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <div class="sp32">&zwnj;</div>
+
+                  <!-- Final CTA -->
+                  <table role="presentation" width="100%" class="panel">
+                    <tr>
+                      <td class="px py center">
+                        <div class="h2">Ready to experience work that works for you?</div>
+                        <div class="sp16">&zwnj;</div>
+                        <a class="btn" href="https://ralvie.ai?utm_source=email&utm_medium=cta&utm_campaign=clockify-compare" target="_blank">Start Free Trial</a>
+                        <span style="display:inline-block;width:8px"></span>
+                        <a class="btn btn-alt" href="https://ralvie.ai/#pricing?utm_source=email&utm_medium=cta&utm_campaign=clockify-compare" target="_blank">Use Freemium Plan</a>
+                        <span style="display:inline-block;width:8px"></span>
+                        <a class="btn btn-ghost" href="https://cal.com/ralvie/demo?utm_source=email&utm_medium=cta&utm_campaign=clockify-compare" target="_blank">Schedule a Demo</a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <div class="sp24">&zwnj;</div>
+
+                  <!-- Footer -->
+                  <table role="presentation" width="100%">
+                    <tr>
+                      <td class="center p">
+                        <a href="https://ralvie.ai" target="_blank" style="color:#ffffff;">ralvie.ai</a>
+                      </td>
+                    </tr>
+                    <tr><td class="sp8">&zwnj;</td></tr>
+                    <tr>
+                      <td class="center">
+                        <!-- Horizontal social icons (dark white with hover to light white) -->
+                        <table role="presentation" align="center" class="social">
+                          <tr>
+                            <td style="padding:0 6px">
+                              <a href="https://facebook.com/ralvieai" target="_blank">
+                                <img src="https://img.icons8.com/ios-filled/48/E5E7EB/facebook--v1.png" width="28" height="28" alt="Facebook">
+                              </a>
+                            </td>
+                            <td style="padding:0 6px">
+                              <a href="https://twitter.com/ralvieai" target="_blank">
+                                <img src="https://img.icons8.com/ios-filled/48/E5E7EB/x.png" width="28" height="28" alt="X">
+                              </a>
+                            </td>
+                            <td style="padding:0 6px">
+                              <a href="https://linkedin.com/company/ralvieai" target="_blank">
+                                <img src="https://img.icons8.com/ios-filled/50/E5E7EB/linkedin.png" width="28" height="28" alt="LinkedIn">
+                              </a>
+                            </td>
+                            <td style="padding:0 6px">
+                              <a href="https://instagram.com/ralvieai" target="_blank">
+                                <img src="https://img.icons8.com/ios-filled/50/E5E7EB/instagram-new.png" width="28" height="28" alt="Instagram">
+                              </a>
+                            </td>
+                            <td style="padding:0 6px">
+                              <a href="https://youtube.com/@ralvieai" target="_blank">
+                                <img src="https://img.icons8.com/ios-filled/50/E5E7EB/youtube-play.png" width="28" height="28" alt="YouTube">
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr><td class="sp16">&zwnj;</td></tr>
+                    <tr>
+                      <td class="center" style="font:400 12px/1.6 Inter,Segoe UI,Arial,sans-serif; color:#ffffff;">
+                        You’re receiving this because you subscribed to updates from Ralvie AI.
+                        <a href="#" style="color:#ffffff;">Unsubscribe</a>
+                      </td>
+                    </tr>
+                    <tr><td class="sp32">&zwnj;</td></tr>
+                  </table>
+
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </center>
+  </body>
+</html>
